@@ -1,4 +1,4 @@
-# Dunder __buildins__, __init__
+# Dunder __buildins__ __init__
 message = "PYTHON: Everything is object!"
 print(message)
 
