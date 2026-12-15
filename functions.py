@@ -36,10 +36,26 @@ def give_greet(name, age=25):
     print("give_greet is executed")
     return f"Hi {name}, you are {age} years old!"
 
-# CALL 
+
+# CALL
 result3 = give_greet(name="ALI", age=29)
 print("result3:", result3)
 
 result4 = give_greet("ALI")
 print("result4:", result4)
 
+
+
+
+
+print("===== Scope =====")
+b = 100 #3
+
+
+# DEFINE
+def calculate(a, b): #2
+    c = a * b #1
+    print(f"the c value: {c}")
+
+    # CALL
+calculate(5, 50)
