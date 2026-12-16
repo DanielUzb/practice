@@ -47,7 +47,6 @@ finally:
 
 #try:
     #print("passed here")
-        # a = car_dict.speed
         #result2 = car_dict["origin"]
         # print("result2:", result2)
     #except Exception as err:
