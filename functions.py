@@ -45,17 +45,15 @@ result4 = give_greet("ALI")
 print("result4:", result4)
 
 
-
-
-
 print("===== Scope =====")
-b = 100 #3
-
+b = 100  # 3
 
 # DEFINE
-def calculate(a, b): #2
-    c = a * b #1
+def calculate(a, b):  # 2
+    c = a * b  # 1
     print(f"the c value: {c}")
+
 
     # CALL
 calculate(5, 50)
+ 
