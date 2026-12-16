@@ -44,3 +44,16 @@ else:
     print("Executed successfully without errors")
 finally:
     print("Final closing logic")
+
+#try:
+    #print("passed here")
+        # a = car_dict.speed
+        #result2 = car_dict["origin"]
+        # print("result2:", result2)
+    #except Exception as err:
+     #   print("General Error", err)
+
+    # else: 
+       # print("Executed successfully without errors")
+    # finally:
+       # print("Final closing logic")
